@@ -1,4 +1,3 @@
-Ori Shtalhaim
 
 ## Exercise 1
 
